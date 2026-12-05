@@ -148,8 +148,7 @@ directedFormatterVerbose = MkDirectedFormatter CaseFormatLower DirectionFormatLo
 --
 -- @since 0.1
 formatDirection ::
-  ( Directed a
-  ) =>
+  (Directed a) =>
   DirectedFormatter ->
   a ->
   Text
